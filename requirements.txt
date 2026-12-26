@@ -1,0 +1,11 @@
+numpy>=1.23
+pandas>=1.5
+scipy>=1.10
+scikit-learn>=1.2
+networkx>=3.0
+anndata>=0.9
+scanpy>=1.9
+requests>=2.28
+tqdm>=4.65
+torch>=2.0
+torch-geometric>=2.4
